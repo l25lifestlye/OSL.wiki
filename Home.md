@@ -4,4 +4,4 @@ OSL Fast Wiki!
 * TechHome
 * 3D Printer
 * Easy Robotic Assistents
-* Green Enery
+* Green Energy
